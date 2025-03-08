@@ -25,7 +25,6 @@ New to XShooter? Check out our [Tutorial](Tutorial) to learn how to play and dom
 
 - [Tutorial](Tutorial): Learn how to play XShooter.
 - [Achievements](Achievements): Discover all the achievements you can unlock.
-- [Leaderboard](Leaderboard): Understand how the leaderboard works.
 - [FAQ](FAQ): Common questions and answers about the game.
 
 ---
